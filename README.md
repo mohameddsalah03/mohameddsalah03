@@ -19,8 +19,8 @@
 
 ###  Curriculum Vitae
 <p align="left">
-  <a href="https://drive.google.com/file/d/1jAcBTwEqr-9uTrMboqt_oOJ6uJamp3Ek/view?usp=drive_link">
-    <img src="https://img.shields.io/badge/Download-My%20Resume-red?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white" />
+  <a href="https://drive.google.com/drive/folders/1hSaZtCgTVx2LwWFcradJkvSkWHyKUQmB?usp=drive_link">
+    <img src="https://img.shields.io/badge/Access-My%20Portfolio%20%26%20CV-red?style=for-the-badge&logo=google-drive&logoColor=white" />
   </a>
 </p>
 
