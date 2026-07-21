@@ -14,7 +14,7 @@
 ###  About Me
 -  Specialized in building scalable backend solutions using **ASP.NET Core**.
 -  Deep focus on **Clean Architecture**, **SOLID principles**, and **Design Patterns** (Repository, Unit of Work).
--  CS Graduate from Zagazig University with a GPA of **3.4/4.0**.
+-  CS Graduate from Zagazig University with a GPA of **3.5/4.0**.
 -  Passionate about performance optimization and writing maintainable code.
 
 ###  Curriculum Vitae
